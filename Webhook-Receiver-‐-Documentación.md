@@ -184,8 +184,10 @@ Estructura de Datos:
 Para Factura Disponible:
 <img width="525" height="242" alt="image" src="https://github.com/user-attachments/assets/9bd42ba9-ae31-45df-bea4-f47c7464b091" />
 
+
 Para Factura Pagada:
 <img width="523" height="244" alt="image" src="https://github.com/user-attachments/assets/512a359e-d41b-4911-b874-e1c877ecad2d" />
+
 
 📞 Casos de Uso Comunes
 1. Sistema de Contabilidad Automatizado
