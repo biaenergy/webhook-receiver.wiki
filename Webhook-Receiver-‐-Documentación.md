@@ -1,6 +1,6 @@
 # Documentación consumo de energía y estados de facturas
 
-📋 #Guía de Configuración de Webhooks de Energía - BIA Energy
+📋 # Guía de Configuración de Webhooks de Energía - BIA Energy
 🎯 ¿Qué es un Webhook de energía?
 Un webhook es como un "mensajero automático" que envía información de tu consumo de energía a una dirección web que tú especifiques, de forma automática y programada.
 Piénsalo así: Es como tener un asistente que cada mes te envía un reporte completo de tu consumo de energía directamente a tu sistema o aplicación.
@@ -92,7 +92,7 @@ Ejemplo de formato de Datos en consumo de energía:
 <img width="527" height="245" alt="image" src="https://github.com/user-attachments/assets/5cef58b4-2574-4588-b5cb-0efb518886c4" />
 
 
-#Guía de Configuración de Webhooks de Facturas - BIA Energy
+# Guía de Configuración de Webhooks de Facturas - BIA Energy
 🎯 ¿Qué es un Webhook de Facturas?
 Un webhook de facturas es un "mensajero automático" que te notifica inmediatamente cuando:
 📄 Una nueva factura está disponible para descargar
