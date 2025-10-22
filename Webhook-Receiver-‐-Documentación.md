@@ -1,4 +1,4 @@
-# Webhook Receiver - Documentación
+# Documentación consumo de energía y estados de facturas
 
 ## 📋 Descripción
 Servidor para recibir webhooks con verificación de firma HMAC.
