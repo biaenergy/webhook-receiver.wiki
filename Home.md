@@ -1,1 +1,1 @@
-Welcome to the webhook-receiver wiki!
+Sincronización con webhooks
