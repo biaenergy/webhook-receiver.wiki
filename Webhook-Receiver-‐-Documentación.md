@@ -210,7 +210,8 @@ Integra con sistemas de gestión
 
 
 ## 📚 Documentación
-- [Guía de Configuración de Webhooks](https://github.com/user-attachments/files/23058256/documentacion-webhook.pdf)
+- [Guía de Configuración de Webhooks](https://github.com/user-attachments/files/23220951/documentacion-webhook.4.pdf)
+
 
 ## 🚀 Inicio Rápido
 ```bash
