@@ -90,7 +90,8 @@ X-Webhook-Timestamp: [fecha-rfc3339]
 X-Webhook-ID: [id-del-webhook]
 
 Ejemplo de formato de Datos en consumo de energía:
-<img width="527" height="245" alt="image" src="https://github.com/user-attachments/assets/5cef58b4-2574-4588-b5cb-0efb518886c4" />
+<img width="531" height="507" alt="image" src="https://github.com/user-attachments/assets/45da55f2-b83a-428b-9ee1-c5c820126a0e" />
+
 
 
 ### Guía de Configuración de Webhooks de Facturas - BIA Energy
